@@ -1,0 +1,5 @@
+n=int(input("Enter no of patient age below 17 :"))
+m=int(input("Enter no of patient age between 17 to 40 :"))
+p=int(input("Enter no of patient age above 40 :"))
+total= (n*200)+(m*400)+(p*300)
+print("Total earnings in a day :", total,"INR")
