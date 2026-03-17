@@ -1,0 +1,14 @@
+a=int(input("Enter the number of interior walls:"))
+b=int(input("Enter the number of exterior walls:"))
+for i in range a:
+  inter=int(input("Enter the square feet :))
+  insq+=area
+  ti=insq*18
+for i in range b:
+  exter=int(input("Enter the square feet :))
+  exsq+=area
+  te=exsq*12
+total=ti+te
+print("Total cost for painting :" total)
+
+
