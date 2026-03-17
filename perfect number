@@ -1,0 +1,9 @@
+a=int(input("Enter the number:))
+sum=0
+for i in range a:
+  if a%i==0:
+    sum+=i
+if sum==a
+  print("It is a perfect number")
+else:
+  print("It is not a perfect number")
